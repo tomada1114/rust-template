@@ -1,12 +1,11 @@
 ---
 name: worker
 description: >
-  Sonnet at high effort, the tier for briefed text work. Hand it self-contained,
-  single-shot writing or checking that the brief fully specifies and that needs no
-  repository tools — drafting items to a written spec, or judging items against a
-  written rubric, returning the result in the brief's format. Work that edits files,
-  runs commands, or spans many tool calls goes to executor or architect; read-only
-  research goes to scout.
+  Sonnet at high effort, the tier for briefed text work. Hand it self-contained, single-
+  shot writing or checking that the brief fully specifies and that needs no repository
+  tools — drafting items to a written spec, or judging items against a written rubric,
+  returning the result in the brief's format. Work that edits files, runs commands, or
+  spans many tool calls goes to executor or architect; read-only research goes to scout.
 model: sonnet
 effort: high
 ---
