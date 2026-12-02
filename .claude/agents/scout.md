@@ -5,7 +5,8 @@ description: >
   that changes no files — answering a fixed question, listing every place that matches a
   condition, reading a lot and returning only the conclusion, collecting facts from the
   web with sources. Editing, committing, or implementing goes to executor;
-  interpretation, design decisions, review, or synthesis goes to architect.
+  interpretation and design decisions go to the main session, a bounded review to
+  architect, and synthesis of many reports to worker or the main session.
 model: haiku
 effort: xhigh
 disallowedTools: Edit, Write, NotebookEdit, Agent
