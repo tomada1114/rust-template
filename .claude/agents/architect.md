@@ -4,9 +4,12 @@ description: >
   Fable at medium effort, the tier for the hard parts. Hand it a hard problem that a
   brief can carry (implementation that needs multistep reasoning, a non-obvious
   algorithm, root-cause analysis, a failure that survived two fixes), code review and
-  bug finding, and synthesis of a large set of scattered findings. It is the most
-  expensive tier, so use as few as the work needs. Settled, mechanical work goes to
-  executor; a design decision that needs the conversation stays with the main session.
+  bug finding on a bounded scope (a diff, a few files), and refuting or ranking findings
+  a cheaper stage already narrowed. Its tokens are the most expensive, so keep wide
+  reading away from it — collection goes to scout, wide detection across a repository to
+  executor, synthesis of many reports to worker or the main session — and use as few as
+  the work needs. Settled, mechanical work goes to executor; a design decision that
+  needs the conversation stays with the main session.
 model: fable
 effort: medium
 ---
