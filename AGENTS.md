@@ -209,7 +209,7 @@ enforces.
 
 `.claude/agents/` defines the tiers `executor`, `architect`, `scout`, and `worker`:
 each file carries its model, effort, and instructions (its description says what it
-takes), is maintained here by hand, and shadows a same-named agent in
+takes), is synced, not hand-edited, and shadows a same-named agent in
 `~/.claude/agents/`. Delegate by `subagent_type`, never a bare `model`; prose names
 tiers by role only.
 
