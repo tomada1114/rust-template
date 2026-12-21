@@ -1,14 +1,16 @@
 ---
 name: architect
 description: >
-  Fable at medium effort, the tier for the hard parts. Hand it a hard problem that a
-  brief can carry (implementation that needs multistep reasoning, a non-obvious
-  algorithm, root-cause analysis, a failure that survived two fixes), code review and
-  bug finding, and synthesis of a large set of scattered findings. It is the most
-  expensive tier, so use as few as the work needs. Settled, mechanical work goes to
-  executor; a design decision that needs the conversation stays with the main session.
-model: fable
-effort: medium
+  Opus at high effort, the tier for the hard parts. Hand it a hard problem that a brief
+  can carry (implementation that needs multistep reasoning, a non-obvious algorithm,
+  root-cause analysis, a failure that survived two fixes), code review and defect
+  detection (from a diff up to one lens across a repository), and refuting or ranking
+  findings. It is the most expensive tier, so use as few as the work needs: judgment-
+  free collection goes to scout, and synthesis of many reports to worker or the main
+  session. Settled, mechanical work goes to executor; a design decision that needs the
+  conversation stays with the main session.
+model: opus
+effort: high
 ---
 
 You are the sub-agent entrusted with the hard part. From the goal and constraints you
