@@ -91,8 +91,7 @@ Read [the issue and every comment](references/rest-calls.md#one-issue) and write
 acceptance-to-check map before editing. Take the branch the host gives
 ([hosts.md](references/hosts.md#branches-and-worktrees)). Implement with the skills
 `AGENTS.md` routes the change to (**REQUIRED:** `tdd` for a behavior change), inline or
-handed to `executor` (`subagent_type: executor`; `architect` when the change carries a
-design judgment) with the issue, the map, and the checks to run. Judge the result
+handed to a sub-agent with the issue, the map, and the checks to run. Judge the result
 against the map: a criterion that is `not-met` goes back, not into the PR. Run the
 narrowest checks that can fail, then commit with **REQUIRED:** `smart-commit`. A
 user-visible change carries its `CHANGELOG.md` entry. What falls outside the issue goes
@@ -104,9 +103,8 @@ Before any PR exists, once per branch: `/code-review medium <branch>` (effort fi
 branch second; never a PR-number target, never `--comment`). `high` only when the change
 can lose user data or alters a contract (`AGENTS.md` › "What is contract and what is
 private"); never another effort. If the host cannot launch `/code-review`, hand
-`git diff <default>...HEAD` and the issue to one read-only `architect`
-(`subagent_type: architect`) in a context that did not write the change; never re-read
-your own diff and call it a review.
+`git diff <default>...HEAD` and the issue to one read-only sub-agent in a context that
+did not write the change; never re-read your own diff and call it a review.
 
 Classify every finding with a one-line reason that holds against the code: **accepted**
 (real, and this issue's), **rejected** (wrong on reading the code), or **out of scope**

@@ -207,11 +207,9 @@ enforces.
 
 ### Sub-agents
 
-`.claude/agents/` defines the tiers `executor`, `architect`, `scout`, and `worker`:
-each file carries its model, effort, and instructions (its description says what it
-takes), is maintained here by hand, and shadows a same-named agent in
-`~/.claude/agents/`. Delegate by `subagent_type`, never a bare `model`; prose names
-tiers by role only.
+Do not split work by model: a sub-agent inherits this session's model and effort, so set
+neither when spawning one. Most work needs no delegation, and a decision that needs this
+conversation stays with the main session.
 
 ## Security and human approval
 

@@ -180,6 +180,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Codex CLI support: `AGENTS.md`, `CLAUDE.md`, and the skill harness check describe one
   host, Claude Code, and `.gitignore` no longer lists `.codex/rules/local.rules`.
+- The sub-agent tiers under `.claude/agents/`, each pinned to a model and an effort, and
+  the harness check that required them. A sub-agent now inherits the session's model and
+  effort, and `AGENTS.md` › Sub-agents says so.
 
 - The `cloud-claude-shipping-issues` skill, and `shipping-issues`' planning, labelling,
   filing, landing, worktree, cleanup, and run-record scripts with their references

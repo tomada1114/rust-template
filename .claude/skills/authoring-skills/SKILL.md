@@ -140,8 +140,8 @@ later. A compiler error is named by code and plain meaning with its error-index 
 follow `AGENTS.md`; any other is explained in a clause on first use. The language is
 linked, not taught (The Rust Book, https://doc.rust-lang.org/book/).
 
-**Sub-agent steps.** A step handed to `executor`, `architect`, `scout`, or `worker` names the tier
-by `subagent_type` and still works when the main session runs it inline.
+**Sub-agent steps.** A step handed to a sub-agent names no model or effort (it inherits the
+session's) and still works when the main session runs it inline.
 
 ## Size
 
